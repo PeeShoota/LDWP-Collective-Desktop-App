@@ -9,6 +9,8 @@ A simple desktop wrapper around [ldwp.org](https://ldwp.org), available for:
 
 ## Windows
 
+- **Please note that the Windows Release of this application has been discontinued due to my switch back to Linux on the desktop, and all focus is now on the Linux version (Flatpak) that is maintained by XiaoLing.**
+
 ### Installation
 
 #### Version 1.0.2 and newer
