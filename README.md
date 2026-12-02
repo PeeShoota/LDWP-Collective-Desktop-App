@@ -28,11 +28,9 @@ A simple desktop wrapper around [ldwp.org](https://ldwp.org), available for:
 - **.NET 10** (`net10.0-windows`)
 - **Microsoft.Web.WebView2** (version 1.0.3650.58 or compatible)
 
-> **Note for Windows users:** This app has only been built and tested on my daily driver which runs **Windows 10 IoT Enterprise LTSC 21H2**. It should still work on most other modern Windows versions if you have the dependencies needed, but that hasn't been verified.
-
 ## Linux
 
-The Linux version is a native reimplementation in Rust using GTK 4 and WebKitGTK. It was built and tested on **Fedora 45 (KDE Plasma)**, and should work on any distribution with Flatpak.
+The Linux version is a native re-implementation in Rust using GTK 4 and WebKitGTK. It was built and tested on **Fedora 45 (KDE Plasma) by XiaoLing** and tested independently on **Solus 4.9 by Solutary** and should work on any distribution with Flatpak.
 
 ### Installation
 
@@ -101,14 +99,17 @@ To build without Flatpak, you need the GTK 4 and WebKitGTK 6.0 development packa
 - **Download UI:** WebView2 has a built-in download flyout and WebKitGTK does not, so the Linux app has its own download bar.
 - **New-window links to other websites** open in your default browser instead of a popup window.
 
-## Screenshots (Windows)
+## Screenshots (Linux)
 
-The Desktop download page... In the desktop app:
-<img width="1202" height="832" alt="image" src="https://github.com/user-attachments/assets/58618d1b-e073-4aa3-a4c0-c4e14c20f6d1" />
+Homepage view:
+<img width="1920" height="1080" alt="LDWP 1" src="https://github.com/user-attachments/assets/8e1b87e2-3255-4acd-9132-6dce21a12f97" />
+
 
 What downloading a package looks like:
-<img width="2207" height="1024" alt="image" src="https://github.com/user-attachments/assets/41131e58-390d-4d28-b4a6-a3181cfc12d8" />
+<img width="1920" height="1080" alt="LDWP 2" src="https://github.com/user-attachments/assets/86510bac-b11b-4b45-b093-8b4853ac5431" />
+
 
 ## Contributors
 
 - **XiaoLing6028**: created the Linux version (Rust / GTK 4 / WebKitGTK Flatpak)
+- **Solutary**: created the Windows version version (C++ / WinForm / WebView2)
