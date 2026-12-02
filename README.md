@@ -112,4 +112,4 @@ What downloading a package looks like:
 ## Contributors
 
 - **XiaoLing6028**: created the Linux version (Rust / GTK 4 / WebKitGTK Flatpak)
-- **Solutary**: created the Windows version version (C++ / WinForm / WebView2)
+- **Solutary, original creator**: created the Windows version version (C++ / WinForm / WebView2)
