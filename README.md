@@ -9,7 +9,7 @@ A simple desktop wrapper around [ldwp.org](https://ldwp.org), available for:
 
 ## Windows
 
-- **Please note that the Windows Release of this application has been discontinued due to my switch back to Linux on the desktop, and all focus is now on the Linux version (Flatpak) that is maintained by XiaoLing.**
+- **Please note that the standard *win32* release has been discontinued due to my switch back to Linux on the desktop, and all development is now focused on the Linux version (Flatpak) that is maintained by XiaoLing. Feel free to fork either, but the windows release should keep working for a relatively good amount of time given it's WebView2.**
 
 ### Installation
 
