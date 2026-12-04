@@ -30,7 +30,7 @@ A simple desktop wrapper around [ldwp.org](https://ldwp.org), available for:
 
 ## Linux
 
-The Linux version is a native re-implementation in Rust using GTK 4 and WebKitGTK. It was built and tested on **Fedora 45 (KDE Plasma) by XiaoLing** and tested independently on **Solus 4.9 by Solutary** and should work on any distribution with Flatpak.
+The Linux version is a native re-implementation in Rust using GTK 4 and WebKitGTK. It was built and tested on **Fedora 45 (KDE Plasma)** and tested independently on **Solus 4.9 (KDE Plasma+Hyprland)** and should work on any distribution with Flatpak.
 
 ### Installation
 
